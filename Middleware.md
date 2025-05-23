@@ -13,6 +13,7 @@ Setting up error handlers and configuring error reporting tools.
 ## Post-processing
 > Tasks that occur after the main processing.
 
+### Transformation
 ### Response Formatting
 ### Logging
 ### Error Handling

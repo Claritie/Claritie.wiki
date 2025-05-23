@@ -1,8 +1,16 @@
 ## Pre-processing
-> Authentication, validation, logging incoming requests
-
-## Main processing
-> Core application logic (see Core)
+### Authentication
+### Validation
+### Incoming Requests - Logging
 
 ## Post-processing
-> Error handling, response formatting, cleanup, error reporting
+### Response Formatting
+### Logging
+### Error Handling
+### Error Reporting
+### Cleanup
+
+----
+
+### Main Processing
+CCore application logic (see Core) can be consider as the main processing layer.
